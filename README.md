@@ -115,7 +115,7 @@ commit, fechado el día de su publicación en el Diario Oficial de la Federació
 | [`lfmped`](../../tree/lfmped) | Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo | 4 | 2014-08-11 a 2025-03-18 | 0 |
 | [`lfmzaah`](../../tree/lfmzaah) | Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos | 5 | 1986-01-13 a 2025-11-14 | 2 |
 | [`lfpa`](../../tree/lfpa) | Ley Federal de Procedimiento Administrativo | 6 | 2000-05-30 a 2025-11-14 | 0 |
-| [`lfpc`](../../tree/lfpc) | Ley Federal de Protección al Consumidor | 28 | 2006-12-19 a 2025-12-23 | 14 |
+| [`lfpc`](../../tree/lfpc) | Ley Federal de Protección al Consumidor | 30 | 2006-12-19 a 2025-12-23 | 12 |
 | [`lfpca`](../../tree/lfpca) | Ley Federal de Procedimiento Contencioso Administrativo | 11 | 2005-12-01 a 2026-06-09 | 2 |
 | [`lfpdppp`](../../tree/lfpdppp) | Ley Federal de Protección de Datos Personales en Posesión de los Particulares | 2 | 2025-03-20 a 2025-11-14 | 0 |
 | [`lfped`](../../tree/lfped) | Ley Federal para Prevenir y Eliminar la Discriminación | 15 | 2003-06-11 a 2025-11-14 | 4 |
@@ -203,7 +203,7 @@ commit, fechado el día de su publicación en el Diario Oficial de la Federació
 | [`lic`](../../tree/lic) | Ley de Instituciones de Crédito | 15 | 2006-07-18 a 2025-11-14 | 7 |
 | [`lical`](../../tree/lical) | Ley de Infraestructura de la Calidad | 1 | 2020-07-01 a 2020-07-01 | 0 |
 | [`lie`](../../tree/lie) | Ley de Inversión Extranjera | 11 | 2006-07-18 a 2024-05-27 | 1 |
-| [`lieps`](../../tree/lieps) | Ley del Impuesto Especial sobre Producción y Servicios | 22 | 2006-12-27 a 2025-12-22 | 3 |
+| [`lieps`](../../tree/lieps) | Ley del Impuesto Especial sobre Producción y Servicios | 23 | 2006-12-27 a 2025-12-22 | 2 |
 | [`lif-2026`](../../tree/lif-2026) | Ley de Ingresos de la Federación 2026 | 1 | 2025-11-07 a 2025-11-07 | 0 |
 | [`lifnct`](../../tree/lifnct) | Ley del Instituto del Fondo Nacional para el Consumo de los Trabajadores | 3 | 2006-04-24 a 2024-01-03 | 0 |
 | [`lifnvt`](../../tree/lifnvt) | Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores | 15 | 2005-06-01 a 2025-02-21 | 2 |
@@ -241,8 +241,8 @@ commit, fechado el día de su publicación en el Diario Oficial de la Federació
 | [`lobnefaa`](../../tree/lobnefaa) | Ley Orgánica del Banco Nacional del Ejército, Fuerza Aérea y Armada | 3 | 2002-06-24 a 2014-01-10 | 0 |
 | [`lobnosp`](../../tree/lobnosp) | Ley Orgánica del Banco Nacional de Obras y Servicios Públicos | 5 | 2005-08-01 a 2024-04-01 | 0 |
 | [`locfcrl`](../../tree/locfcrl) | Ley Orgánica del Centro Federal de Conciliación y Registro Laboral | 1 | 2020-01-06 a 2020-01-06 | 0 |
-| [`locg`](../../tree/locg) | Ley Orgánica del Congreso General de los Estados Unidos Mexicanos | 23 | 2006-09-13 a 2025-07-07 | 7 |
-| [`loefam`](../../tree/loefam) | Ley Orgánica del Ejército y Fuerza Aérea Mexicanos | 13 | 1998-01-23 a 2025-07-16 | 2 |
+| [`locg`](../../tree/locg) | Ley Orgánica del Congreso General de los Estados Unidos Mexicanos | 25 | 2006-09-13 a 2025-07-07 | 5 |
+| [`loefam`](../../tree/loefam) | Ley Orgánica del Ejército y Fuerza Aérea Mexicanos | 14 | 1998-01-23 a 2025-07-16 | 1 |
 | [`log`](../../tree/log) | Ley de Organizaciones Ganaderas | 2 | 1999-01-06 a 2012-04-09 | 0 |
 | [`loinah`](../../tree/loinah) | Ley Orgánica del Instituto Nacional de Antropología e Historia | 2 | 1998-01-23 a 2015-12-17 | 0 |
 | [`loipn`](../../tree/loipn) | Ley Orgánica del Instituto Politécnico Nacional | 1 | 1982-05-28 a 1982-05-28 | 0 |
@@ -263,7 +263,7 @@ commit, fechado el día de su publicación en el Diario Oficial de la Federació
 | [`lpdusf`](../../tree/lpdusf) | Ley de Protección y Defensa al Usuario de Servicios Financieros | 9 | 2006-06-06 a 2025-11-14 | 1 |
 | [`lpeam`](../../tree/lpeam) | Ley de Protección del Espacio Aéreo Mexicano | 1 | 2023-03-01 a 2023-03-01 | 0 |
 | [`lperc`](../../tree/lperc) | Ley de Premios, Estímulos y Recompensas Civiles | 14 | 2006-06-30 a 2024-04-01 | 1 |
-| [`lpf`](../../tree/lpf) | Ley de la Policía Federal | 4 | 2010-11-30 a 2025-11-14 | 0 |
+| [`lpf`](../../tree/lpf) | Ley de la Policía Federal | 5 | 2009-06-01 a 2025-11-14 | 0 |
 | [`lplan`](../../tree/lplan) | Ley de Planeación | 9 | 2003-06-13 a 2026-01-15 | 0 |
 | [`lpo`](../../tree/lpo) | Ley de Productos Orgánicos | 1 | 2006-02-07 a 2006-02-07 | 0 |
 | [`lppddhp`](../../tree/lppddhp) | Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas | 4 | 2012-06-25 a 2022-04-28 | 0 |
@@ -320,7 +320,7 @@ commit, fechado el día de su publicación en el Diario Oficial de la Federació
 | [`oga`](../../tree/oga) | Ordenanza General de la Armada | 1 | 2000-10-19 a 2000-10-19 | 0 |
 | [`pef-2026`](../../tree/pef-2026) | Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2026 | 1 | 2025-11-21 a 2025-11-21 | 0 |
 | [`reg-diputados`](../../tree/reg-diputados) | Reglamento de la Cámara de Diputados | 21 | 2011-04-20 a 2025-05-07 | 11 |
-| [`reg-senado`](../../tree/reg-senado) | Reglamento del Senado de la República | 16 | 2011-02-09 a 2024-12-06 | 4 |
+| [`reg-senado`](../../tree/reg-senado) | Reglamento del Senado de la República | 17 | 2011-02-09 a 2024-12-06 | 3 |
 | [`rgic`](../../tree/rgic) | Reglamento para el Gobierno Interior del Congreso General de los Estados Unidos Mexicanos | 3 | 1981-11-27 a 2010-12-24 | 0 |
 <!-- /ramas -->
 
