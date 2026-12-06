@@ -16,7 +16,7 @@ commit, fechado el día de su publicación en el Diario Oficial de la Federació
 | [`cmpp`](../../tree/cmpp) | Código Militar de Procedimientos Penales | 4 | 2018-06-21 a 2025-11-14 | 0 |
 | [`cnpcf`](../../tree/cnpcf) | Código Nacional de Procedimientos Civiles y Familiares | 4 | 2023-06-07 a 2026-01-15 | 0 |
 | [`cnpp`](../../tree/cnpp) | Código Nacional de Procedimientos Penales | 9 | 2014-03-05 a 2025-11-28 | 6 |
-| [`cpf`](../../tree/cpf) | Código Penal Federal | 47 | 2006-06-30 a 2026-03-13 | 22 |
+| [`cpf`](../../tree/cpf) | Código Penal Federal | 48 | 2006-06-30 a 2026-11-13 | 22 |
 | [`egdf`](../../tree/egdf) | Estatuto de Gobierno del Distrito Federal | 5 | 1999-10-14 a 2014-06-27 | 0 |
 | [`laam`](../../tree/laam) | Ley de Ascensos de la Armada de México | 3 | 2004-06-25 a 2025-12-17 | 4 |
 | [`laassp`](../../tree/laassp) | Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público | 1 | 2025-04-16 a 2025-04-16 | 0 |
@@ -93,7 +93,7 @@ commit, fechado el día de su publicación en el Diario Oficial de la Federació
 | [`lfcpo`](../../tree/lfcpo) | Ley Federal de Consulta Popular | 1 | 2021-05-19 a 2021-05-19 | 0 |
 | [`lfcpq`](../../tree/lfcpq) | Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos | 4 | 1997-12-26 a 2023-05-03 | 0 |
 | [`lfcsq`](../../tree/lfcsq) | Ley Federal para el Control de Sustancias Químicas Susceptibles de Desvío para la Fabricación de Armas Químicas | 3 | 2009-07-03 a 2024-06-14 | 0 |
-| [`lfd`](../../tree/lfd) | Ley Federal de Derechos | 17 | 2008-11-13 a 2025-11-07 | 7 |
+| [`lfd`](../../tree/lfd) | Ley Federal de Derechos | 18 | 2008-11-13 a 2026-11-13 | 7 |
 | [`lfda`](../../tree/lfda) | Ley Federal del Derecho de Autor | 12 | 2003-07-23 a 2026-05-14 | 2 |
 | [`lfdc`](../../tree/lfdc) | Ley Federal de los Derechos del Contribuyente | 1 | 2005-06-23 a 2005-06-23 | 0 |
 | [`lfdeapd`](../../tree/lfdeapd) | Ley Federal de Declaración Especial de Ausencia para Personas Desaparecidas | 3 | 2018-06-22 a 2024-04-01 | 0 |
@@ -121,7 +121,7 @@ commit, fechado el día de su publicación en el Diario Oficial de la Federació
 | [`lfped`](../../tree/lfped) | Ley Federal para Prevenir y Eliminar la Discriminación | 15 | 2003-06-11 a 2025-11-14 | 4 |
 | [`lfpiorpi`](../../tree/lfpiorpi) | Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita | 4 | 2012-10-17 a 2025-07-16 | 0 |
 | [`lfppcpcia`](../../tree/lfppcpcia) | Ley Federal de Protección del Patrimonio Cultural de los Pueblos y Comunidades Indígenas y Afromexicanas | 3 | 2022-01-17 a 2025-11-14 | 0 |
-| [`lfppi`](../../tree/lfppi) | Ley Federal de Protección a la Propiedad Industrial | 4 | 2020-07-01 a 2026-04-03 | 0 |
+| [`lfppi`](../../tree/lfppi) | Ley Federal de Protección a la Propiedad Industrial | 5 | 2020-07-01 a 2026-11-13 | 0 |
 | [`lfppipp`](../../tree/lfppipp) | Ley Federal para la Protección a Personas que Intervienen en el Procedimiento Penal | 1 | 2021-05-20 a 2021-05-20 | 0 |
 | [`lfprh`](../../tree/lfprh) | Ley Federal de Presupuesto y Responsabilidad Hacendaria | 19 | 2006-12-27 a 2026-04-09 | 2 |
 | [`lfpsdmh`](../../tree/lfpsdmh) | Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos | 5 | 2016-01-12 a 2021-11-12 | 1 |
@@ -205,6 +205,7 @@ commit, fechado el día de su publicación en el Diario Oficial de la Federació
 | [`lie`](../../tree/lie) | Ley de Inversión Extranjera | 11 | 2006-07-18 a 2024-05-27 | 1 |
 | [`lieps`](../../tree/lieps) | Ley del Impuesto Especial sobre Producción y Servicios | 23 | 2006-12-27 a 2025-12-22 | 2 |
 | [`lif-2026`](../../tree/lif-2026) | Ley de Ingresos de la Federación 2026 | 1 | 2025-11-07 a 2025-11-07 | 0 |
+| [`lif-2027`](../../tree/lif-2027) | Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2027 | 1 | 2026-11-13 a 2026-11-13 | 0 |
 | [`lifnct`](../../tree/lifnct) | Ley del Instituto del Fondo Nacional para el Consumo de los Trabajadores | 3 | 2006-04-24 a 2024-01-03 | 0 |
 | [`lifnvt`](../../tree/lifnvt) | Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores | 15 | 2005-06-01 a 2025-02-21 | 2 |
 | [`liispcen`](../../tree/liispcen) | Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional | 3 | 2015-05-06 a 2024-04-17 | 0 |
@@ -215,7 +216,7 @@ commit, fechado el día de su publicación en el Diario Oficial de la Federació
 | [`lisf`](../../tree/lisf) | Ley de Instituciones de Seguros y de Fianzas | 6 | 2013-04-04 a 2025-11-14 | 0 |
 | [`lish`](../../tree/lish) | Ley de Ingresos sobre Hidrocarburos | 4 | 2014-08-11 a 2025-03-18 | 0 |
 | [`lisipl`](../../tree/lisipl) | Impuesto sobre Servicios Expresamente Declarados de Interés Público por Ley, en los que Intervengan Empresas Concesionarias de Bienes del Dominio Directo de la Nación (LEY que establece, reforma y adiciona las disposiciones relativas a diversos impuestos) | 1 | 1968-12-31 a 1968-12-31 | 0 |
-| [`lisr`](../../tree/lisr) | Ley del Impuesto sobre la Renta | 9 | 2013-12-11 a 2024-04-01 | 0 |
+| [`lisr`](../../tree/lisr) | Ley del Impuesto sobre la Renta | 10 | 2013-12-11 a 2026-11-13 | 0 |
 | [`lissfam`](../../tree/lissfam) | Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas | 11 | 2006-05-08 a 2025-12-16 | 2 |
 | [`lissste`](../../tree/lissste) | Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado | 18 | 2007-03-31 a 2026-01-15 | 3 |
 | [`liva`](../../tree/liva) | Ley del Impuesto al Valor Agregado | 10 | 2006-07-18 a 2021-11-12 | 0 |
