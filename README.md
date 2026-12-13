@@ -92,7 +92,6 @@ commit, fechado el día de su publicación en el Diario Oficial de la Federació
 | [`lfcp`](../../tree/lfcp) | Ley Federal de Correduría Pública | 3 | 2006-05-23 a 2012-04-09 | 0 |
 | [`lfcpo`](../../tree/lfcpo) | Ley Federal de Consulta Popular | 1 | 2021-05-19 a 2021-05-19 | 0 |
 | [`lfcpq`](../../tree/lfcpq) | Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos | 4 | 1997-12-26 a 2023-05-03 | 0 |
-| [`lfcsq`](../../tree/lfcsq) | Ley Federal para el Control de Sustancias Químicas Susceptibles de Desvío para la Fabricación de Armas Químicas | 3 | 2009-07-03 a 2024-06-14 | 0 |
 | [`lfd`](../../tree/lfd) | Ley Federal de Derechos | 18 | 2008-11-13 a 2026-11-13 | 7 |
 | [`lfda`](../../tree/lfda) | Ley Federal del Derecho de Autor | 12 | 2003-07-23 a 2026-05-14 | 2 |
 | [`lfdc`](../../tree/lfdc) | Ley Federal de los Derechos del Contribuyente | 1 | 2005-06-23 a 2005-06-23 | 0 |
@@ -202,7 +201,7 @@ commit, fechado el día de su publicación en el Diario Oficial de la Federació
 | [`lhheum`](../../tree/lhheum) | Ley de los Husos Horarios en los Estados Unidos Mexicanos | 2 | 2022-10-28 a 2022-11-29 | 0 |
 | [`lic`](../../tree/lic) | Ley de Instituciones de Crédito | 15 | 2006-07-18 a 2025-11-14 | 7 |
 | [`lical`](../../tree/lical) | Ley de Infraestructura de la Calidad | 1 | 2020-07-01 a 2020-07-01 | 0 |
-| [`lie`](../../tree/lie) | Ley de Inversión Extranjera | 11 | 2006-07-18 a 2024-05-27 | 1 |
+| [`lie`](../../tree/lie) | Ley de Inversión Extranjera | 12 | 2006-07-18 a 2026-11-19 | 1 |
 | [`lieps`](../../tree/lieps) | Ley del Impuesto Especial sobre Producción y Servicios | 23 | 2006-12-27 a 2025-12-22 | 2 |
 | [`lif-2026`](../../tree/lif-2026) | Ley de Ingresos de la Federación 2026 | 1 | 2025-11-07 a 2025-11-07 | 0 |
 | [`lif-2027`](../../tree/lif-2027) | Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2027 | 1 | 2026-11-13 a 2026-11-13 | 0 |
