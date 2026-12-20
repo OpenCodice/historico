@@ -19,6 +19,7 @@ commit, fechado el día de su publicación en el Diario Oficial de la Federació
 | [`cpf`](../../tree/cpf) | Código Penal Federal | 48 | 2006-06-30 a 2026-11-13 | 22 |
 | [`egdf`](../../tree/egdf) | Estatuto de Gobierno del Distrito Federal | 5 | 1999-10-14 a 2014-06-27 | 0 |
 | [`laam`](../../tree/laam) | Ley de Ascensos de la Armada de México | 3 | 2004-06-25 a 2025-12-17 | 4 |
+| [`laassp`](../../tree/laassp) | Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público | 1 | 2025-04-16 a 2025-04-16 | 0 |
 | [`laat`](../../tree/laat) | Ley de Ayuda Alimentaria para los Trabajadores | 1 | 2011-01-17 a 2011-01-17 | 0 |
 | [`lac`](../../tree/lac) | Ley de Aviación Civil | 9 | 2006-07-05 a 2025-11-14 | 0 |
 | [`lacp`](../../tree/lacp) | Ley de Ahorro y Crédito Popular | 7 | 2006-07-18 a 2025-11-14 | 2 |
