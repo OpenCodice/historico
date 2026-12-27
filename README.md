@@ -93,7 +93,7 @@ commit, fechado el día de su publicación en el Diario Oficial de la Federació
 | [`lfcpo`](../../tree/lfcpo) | Ley Federal de Consulta Popular | 1 | 2021-05-19 a 2021-05-19 | 0 |
 | [`lfcpq`](../../tree/lfcpq) | Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos | 4 | 1997-12-26 a 2023-05-03 | 0 |
 | [`lfd`](../../tree/lfd) | Ley Federal de Derechos | 18 | 2008-11-13 a 2026-11-13 | 7 |
-| [`lfda`](../../tree/lfda) | Ley Federal del Derecho de Autor | 12 | 2003-07-23 a 2026-05-14 | 2 |
+| [`lfda`](../../tree/lfda) | Ley Federal del Derecho de Autor | 13 | 2003-07-23 a 2026-12-18 | 2 |
 | [`lfdc`](../../tree/lfdc) | Ley Federal de los Derechos del Contribuyente | 1 | 2005-06-23 a 2005-06-23 | 0 |
 | [`lfdeapd`](../../tree/lfdeapd) | Ley Federal de Declaración Especial de Ausencia para Personas Desaparecidas | 3 | 2018-06-22 a 2024-04-01 | 0 |
 | [`lfdefp`](../../tree/lfdefp) | Ley Federal de Defensoría Pública | 9 | 1998-05-28 a 2024-04-01 | 1 |
